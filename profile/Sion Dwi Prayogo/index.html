@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sion Dwi Prayogo | Personal Profile</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding: 40px 20px;
+            color: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .section-card {
+            background: white;
+            width: 100%;
+            max-width: 550px;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-size: 1rem;
+            margin-bottom: 15px;
+            color: #ef4444;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+        }
+
+        /* Profil Header */
+        .profile-header { text-align: center; }
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            border: 4px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .name { font-size: 1.5rem; font-weight: 800; color: #0f172a; }
+        .tagline { color: #64748b; font-size: 0.9rem; font-weight: 600; }
+
+        /* Deskripsi Tentang Saya */
+        .about-text {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: #334155;
+            text-align: justify;
+        }
+        .highlight {
+            color: #0ea5e9;
+            font-weight: 600;
+        }
+
+        /* List Info */
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .info-row:last-child { border: none; }
+        .label { color: #94a3b8; font-size: 0.85rem; }
+        .value { font-weight: 600; font-size: 0.9rem; color: #1e293b; }
+
+        /* Tombol Kontak */
+        .contact-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .btn-contact {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: 0.3s;
+        }
+        .sms { background: #22c55e; color: white; }
+        .ig { background: #e1306c; color: white; }
+        .fb { background: #1877f2; color: white; }
+        .btn-contact:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+    <div class="section-card profile-header">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sion&mouth=smile" alt="Sion" class="profile-img">
+        <div class="name">Sion Dwi Prayogo</div>
+        <div class="tagline">Pelajar SMAN 2 Mengwi | IPA Enthusiast</div>
+    </div>
+
+    <div class="section-card">
+        <h2><span style="font-size: 1.2rem;">📖</span> Tentang Saya</h2>
+        <div class="about-text">
+            Halo! Saya Sion, seorang pelajar yang saat ini menempuh pendidikan di <span class="highlight">SMA Negeri 2 Mengwi</span>. Saya lahir di Samarinda, namun kini saya bangga menjadi bagian dari komunitas di Selingsing, Bali. 
+            <br><br>
+            Saya memiliki minat yang sangat besar di bidang <span class="highlight">Ilmu Pengetahuan Alam (IPA)</span>. Bagi saya, IPA bukan sekadar pelajaran, tetapi cara untuk memahami bagaimana dunia ini bekerja—mulai dari hukum fisika di balik gerakan benda hingga biologi tentang metabolisme tubuh manusia. 
+            <br><br>
+            Ketertarikan saya pada IPA sangat mendukung hobi saya, yaitu <span class="highlight">Olahraga</span>. Saya senang mempelajari bagaimana nutrisi dan latihan fisik memengaruhi performa tubuh. Menjadi seorang atlet pelajar bagi saya adalah tentang menggabungkan kekuatan fisik dan kecerdasan logika.
+        </div>
+    </div>
+
+    <div class="section-card">
+        <h2><span style="font-size: 1.2rem;">👤</span> Informasi Pribadi</h2>
+        <div class="info-row">
+            <span class="label">Tempat, Tgl Lahir</span>
+            <span class="value">Samarinda, 29 Nov 2009</span>
+        </div>
+        <div class="info-row">
+            <span class="label">Jenis Kelamin</span>
+            <span class="value">Laki-laki</span>
+        </div>
+        <div class="info-row">
+            <span class="label">Status</span>
+            <span class="value">Pelajar Aktif</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <h2><span style="font-size: 1.2rem;">📍</span> Lokasi</h2>
+        <div class="info-row">
+            <span class="label">Alamat</span>
+            <span class="value">Selingsing, Bali</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <h2><span style="font-size: 1.2rem;">📱</span> Hubungi Saya</h2>
+        <div class="contact-grid">
+            <a href="sms:+6281234567890" class="btn-contact sms">SMS Sekarang</a>
+            <a href="https://instagram.com" class="btn-contact ig">Instagram</a>
+            <a href="https://facebook.com" class="btn-contact fb">Facebook</a>
+        </div>
+    </div>
+
+    <p style="font-size: 0.7rem; color: #94a3b8; margin-top: 10px;">Created for Sion Dwi Prayogo • 2026</p>
+
+</body>
+</html>

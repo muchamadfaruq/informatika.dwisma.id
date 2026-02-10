@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Ni Kadek Yuni Kartika Sari</title>
+    <style>
+        /* Menggunakan font modern */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fce4ec 0%, #ffebee 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .profile-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 133, 162, 0.25);
+            width: 350px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Styling Foto Profil */
+        .img-area {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden; /* Penting agar foto tetap bulat */
+            background-color: #ddd;
+        }
+
+        .img-area img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Agar foto tidak gepeng */
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 22px;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .info-list {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            font-size: 14px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .value {
+            color: #333;
+        }
+
+        /* Styling Bagian Spesial */
+        .favorite-box {
+            background: linear-gradient(to right, #ff85a2, #ffb1c1);
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(255, 133, 162, 0.3);
+        }
+
+        .favorite-box strong {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 11px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="profile-card">
+    <div class="img-area">
+        <img src="foto yuni.jpg" alt="Ni Kadek Yuni Kartika Sari">
+    </div>
+
+    <h1>Yuni Kartika Sari</h1>
+    <span class="tagline">📍 Denpasar, Bali</span>
+
+    <div class="info-list">
+        <div class="info-item">
+            <span class="label">Nama Lengkap</span>
+            <span class="value">Ni Kadek Yuni Kartika Sari</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Lahir</span>
+            <span class="value">27 Juni 2008</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Hobi</span>
+            <span class="value">Healing & Refreshing 🌿</span>
+        </div>
+    </div>
+
+    <div class="favorite-box">
+        <strong>Orang Favorit:</strong>
+        <span>I Putu Gilang Pratama <span class="heart">❤️</span></span>
+    </div>
+
+    <div class="footer">
+        Dibuat dengan ❤️ untuk Yuni
+    </div>
+</div>
+
+</body>
+</html>

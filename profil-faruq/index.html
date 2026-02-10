@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muchamad Faruq - Professional CV Pink Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/lucide.min.js"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at top left, #fff1f2, #fce7f3);
+            min-height: 100vh;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(219, 39, 119, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #831843 0%, #db2777 100%);
+            -webkit-background-clip: text;
+            -webkit-fill-color: transparent;
+        }
+
+        .skill-badge {
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .skill-badge:hover {
+            transform: translateY(-2px);
+            background: #f472b6;
+            color: white;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-up {
+            animation: slideIn 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto">
+        <!-- Main Wrapper -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+            <!-- Left Column: Profile & Sidebar -->
+            <div class="lg:col-span-4 space-y-6">
+                <!-- Profile Header -->
+                <div class="glass-card rounded-3xl p-8 text-center animate-fade-up">
+                    <div class="relative w-32 h-32 mx-auto mb-6">
+                        <div class="absolute inset-0 bg-pink-400 rounded-full animate-pulse opacity-20"></div>
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Muchamad&backgroundColor=fdf2f8"
+                            alt="Profil"
+                            class="rounded-full w-full h-full object-cover border-4 border-white shadow-lg relative z-10">
+                    </div>
+                    <h1 class="text-2xl font-bold text-pink-900 mb-1">Muchamad Faruq</h1>
+                    <p class="text-pink-600 font-medium mb-4">S.Pd. | Sosiologi</p>
+
+                    <div class="flex flex-col gap-3 text-left mt-6">
+                        <div class="flex items-center gap-3 text-slate-600">
+                            <i data-lucide="mail" class="w-4 h-4 text-pink-500"></i>
+                            <span class="text-sm">faruq.muchamad@email.com</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-600">
+                            <i data-lucide="phone" class="w-4 h-4 text-pink-500"></i>
+                            <span class="text-sm">+62 8xx xxxx xxxx</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-600">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-pink-500"></i>
+                            <span class="text-sm">Mataram, Indonesia</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-slate-600">
+                            <i data-lucide="calendar" class="w-4 h-4 text-pink-500"></i>
+                            <span class="text-sm">26 Maret 1996</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Card -->
+                <div class="glass-card rounded-3xl p-8 animate-fade-up" style="animation-delay: 0.1s">
+                    <h3 class="text-lg font-bold text-pink-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="zap" class="text-pink-500"></i> Keahlian Utama
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">MS
+                            Office</span>
+                        <span class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">Desain
+                            Grafis</span>
+                        <span class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">Public
+                            Speaking</span>
+                        <span
+                            class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">Administrasi</span>
+                        <span
+                            class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">Manajemen
+                            Bisnis</span>
+                        <span
+                            class="skill-badge px-4 py-2 bg-white rounded-xl text-sm font-medium text-pink-700">Analisis
+                            Sosial</span>
+                    </div>
+                </div>
+
+                <!-- Languages & Hobby -->
+                <div class="glass-card rounded-3xl p-8 animate-fade-up" style="animation-delay: 0.2s">
+                    <h3 class="text-lg font-bold text-pink-900 mb-4">Bahasa & Hobi</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-sm text-slate-500 mb-1">Bahasa Indonesia</p>
+                            <div class="w-full bg-pink-100 rounded-full h-1.5">
+                                <div class="bg-pink-500 h-1.5 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm text-slate-500 mb-1">Bahasa Inggris</p>
+                            <div class="w-full bg-pink-100 rounded-full h-1.5">
+                                <div class="bg-pink-500 h-1.5 rounded-full" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-6 border-t border-pink-100">
+                        <p class="text-pink-700 text-sm italic">Olahraga • Hunting • Desain</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Main Info -->
+            <div class="lg:col-span-8 space-y-6">
+
+                <!-- Professional Summary -->
+                <div class="glass-card rounded-3xl p-8 animate-fade-up">
+                    <h3 class="text-xl font-bold text-pink-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="user-check" class="text-pink-500"></i> Profil Profesional
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Lulusan S1 Pendidikan Sosiologi dari Universitas Mataram dengan integritas tinggi dan kemampuan
+                        analisis yang kuat. Memiliki pengalaman yang beragam mulai dari operasional logistik sebagai
+                        <span class="text-pink-600 font-semibold text-pink-700">Self Driver</span> hingga mengelola
+                        bisnis kuliner secara mandiri. Berorientasi pada detail, adaptif terhadap lingkungan baru, dan
+                        memiliki kemampuan komunikasi yang baik untuk bekerja dalam tim maupun secara administratif.
+                    </p>
+                </div>
+
+                <!-- Experience Section -->
+                <div class="glass-card rounded-3xl p-8 animate-fade-up" style="animation-delay: 0.1s">
+                    <h3 class="text-xl font-bold text-pink-900 mb-8 flex items-center gap-2">
+                        <i data-lucide="briefcase" class="text-pink-500"></i> Pengalaman Kerja
+                    </h3>
+
+                    <div
+                        class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-pink-500 before:via-pink-200 before:to-pink-100">
+
+                        <!-- Item 1 -->
+                        <div
+                            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div
+                                class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-pink-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                                <i data-lucide="truck" class="w-4 h-4"></i>
+                            </div>
+                            <div
+                                class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl bg-white/60 border border-white shadow-sm transition hover:shadow-md hover:bg-pink-50/50">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-pink-900">Self Driver</h4>
+                                    <time class="text-xs font-semibold text-pink-500">2021 - Sekarang</time>
+                                </div>
+                                <div class="text-sm font-medium text-pink-700 mb-2">Agung Citra Transformasi</div>
+                                <ul class="text-sm text-slate-600 list-disc list-inside space-y-1">
+                                    <li>Mengelola distribusi unit kendaraan dengan presisi tinggi.</li>
+                                    <li>Menjaga standar keselamatan operasional di lapangan.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div
+                            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                            <div
+                                class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-pink-300 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                                <i data-lucide="store" class="w-4 h-4"></i>
+                            </div>
+                            <div
+                                class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl bg-white/60 border border-white shadow-sm transition hover:shadow-md hover:bg-pink-50/50">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-pink-900">Owner / Pengelola</h4>
+                                    <time class="text-xs font-semibold text-pink-400">2020 - 2021</time>
+                                </div>
+                                <div class="text-sm font-medium text-pink-700 mb-2">Sosis Bakar Karimah Gunungsari</div>
+                                <ul class="text-sm text-slate-600 list-disc list-inside space-y-1">
+                                    <li>Manajemen stok dan strategi pemasaran lokal.</li>
+                                    <li>Pelayanan pelanggan dan manajemen keuangan harian.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Section -->
+                <div class="glass-card rounded-3xl p-8 animate-fade-up" style="animation-delay: 0.2s">
+                    <h3 class="text-xl font-bold text-pink-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="graduation-cap" class="text-pink-500"></i> Pendidikan
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-6 rounded-2xl bg-gradient-to-br from-pink-50 to-rose-50 border border-white">
+                            <p class="text-xs font-bold text-pink-600 uppercase mb-2 text-pink-600">Sarjana (S1)</p>
+                            <h4 class="font-bold text-pink-900 text-lg">Pendidikan Sosiologi</h4>
+                            <p class="text-slate-600 text-sm">Universitas Mataram</p>
+                            <p class="text-pink-400 text-xs mt-4 font-semibold">Lulus Tahun 2020</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-white/50 border border-white">
+                            <p class="text-xs font-bold text-slate-400 uppercase mb-2">Menengah Atas</p>
+                            <h4 class="font-bold text-pink-900 text-lg">SMA Negeri 35 Jakarta</h4>
+                            <p class="text-slate-600 text-sm">Jurusan IPS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <div class="flex justify-center pt-4 animate-fade-up" style="animation-delay: 0.3s">
+                    <button onclick="window.print()"
+                        class="px-8 py-4 bg-pink-600 text-white rounded-2xl font-bold flex items-center gap-3 hover:bg-pink-700 transition-all shadow-xl hover:shadow-pink-200">
+                        <i data-lucide="printer" class="w-5 h-5"></i>
+                        Cetak CV Profesional (Pink)
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Simple Print Enhancement
+        window.onbeforeprint = function () {
+            document.querySelector('button').style.display = 'none';
+        };
+        window.onafterprint = function () {
+            document.querySelector('button').style.display = 'flex';
+        };
+    </script>
+</body>
+
+</html>

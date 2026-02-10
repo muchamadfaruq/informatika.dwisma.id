@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Profesional - Putra Tamaja</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 380px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .top-banner {
+            background: #1e272e;
+            height: 110px;
+        }
+
+        .photo-container {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 6px solid #ffffff;
+            margin: -65px auto 15px auto;
+            overflow: hidden;
+            background: #dfe6e9;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .main-info {
+            text-align: center;
+            padding: 0 25px 25px 25px;
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            color: #2d3436;
+            line-height: 1.3;
+            margin-bottom: 8px;
+        }
+
+        .status-badge {
+            background: #f1f2f6;
+            color: #57606f;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .details-list {
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .detail-group {
+            margin-bottom: 18px;
+            padding-left: 12px;
+            border-left: 3px solid #0984e3;
+        }
+
+        .label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #a4b0be;
+            font-weight: 800;
+        }
+
+        .text {
+            display: block;
+            font-size: 0.95rem;
+            color: #2f3542;
+            margin-top: 2px;
+            font-weight: 500;
+            word-wrap: break-word;
+        }
+
+        .experience-box {
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 12px;
+            margin-top: 6px;
+            border: 1px dashed #ced6e0;
+        }
+
+        .footer-action {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .btn-wa {
+            background: #2ecc71;
+            color: white;
+        }
+
+        .btn-email {
+            background: #f1f2f6;
+            color: #2d3436;
+            border: 1px solid #dfe6e9;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="top-banner"></div>
+        
+        <div class="photo-container">
+            <img src="profil.jpeg" alt="Foto Profil Putra Tamaja">
+        </div>
+        
+        <div class="main-info">
+            <h1>Ida Bagus Made Putra Tamaja Manuaba</h1>
+            <span class="status-badge">Umur: 16 Tahun</span>
+
+            <div class="details-list">
+                <div class="detail-group">
+                    <span class="label">Alamat</span>
+                    <span class="text">Kediri, Tabanan, Bali</span>
+                </div>
+
+                <div class="detail-group">
+                    <span class="label">Kontak</span>
+                    <span class="text">082237273889</span>
+                    <span class="text">tamajasnep@gmail.com</span>
+                </div>
+
+                <div class="detail-group" style="border-left-color: #e67e22;">
+                    <span class="label">Pengalaman Kerja</span>
+                    <div class="experience-box">
+                        <span class="text">• Kerja Bakti Di Sekolah</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-action">
+                <a href="https://wa.me/6282237273889" class="btn btn-wa" target="_blank">
+                    WhatsApp Saya
+                </a>
+                <a href="mailto:tamajasnep@gmail.com" class="btn btn-email">
+                    Kirim Email
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
